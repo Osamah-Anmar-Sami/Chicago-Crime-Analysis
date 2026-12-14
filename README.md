@@ -1,8 +1,6 @@
 # Chicago Crime Analysis (2001 - 2024) 📊
 
-[![Power BI](https://img.shields.io/badge/Power%20BI-Interactive%20Dashboard-F2C811?logo=powerbi&logoColor=black)](https://app.powerbi.com/links/my15_eQvqR?ctid=1158e2d5-dc24-41ad-abce-62841076dbde&pbi_source=linkShare&bookmarkGuid=15a2d92a-01f3-4270-be37-2a325875bb9d)
-
-[![Tableau](https://img.shields.io/badge/Tableau-Interactive%20Dashboard-E97627?logo=tableau&logoColor=white)](https://public.tableau.com/views/ChicagoCrimeAnalysis_17439743970600/ChicagoCrimeAnalysis?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+[![Power BI](https://img.shields.io/badge/Power%20BI-Interactive%20Dashboard-F2C811?logo=powerbi&logoColor=black)](https://app.powerbi.com/links/my15_eQvqR?ctid=1158e2d5-dc24-41ad-abce-62841076dbde&pbi_source=linkShare&bookmarkGuid=15a2d92a-01f3-4270-be37-2a325875bb9d) [![Tableau](https://img.shields.io/badge/Tableau-Interactive%20Dashboard-E97627?logo=tableau&logoColor=white)](https://public.tableau.com/views/ChicagoCrimeAnalysis_17439743970600/ChicagoCrimeAnalysis?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 ## Overview
 This interactive dashboard provides an analysis of crime trends in Chicago from 2001 to 2024. It explores incident volume, domestic-related cases, arrests, and temporal and geographic patterns across time, day of month, hour, community area, block, crime category, and primary crime type.
