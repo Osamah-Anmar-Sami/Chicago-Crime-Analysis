@@ -9,7 +9,6 @@ This interactive dashboard provides an analysis of crime trends in Chicago from 
 - **Chicago Data Portal**: [Chicago Open Data](https://data.cityofchicago.org)
 
 ## Dashboards & Links
-- **Power BI Dashboard**: [Chicago Crimes Analysis (Power BI)](https://app.powerbi.com/links/my15_eQvqR?ctid=1158e2d5-dc24-41ad-abce-62841076dbde&pbi_source=linkShare&bookmarkGuid=15a2d92a-01f3-4270-be37-2a325875bb9d)
 - **Tableau Dashboard**: [Chicago Crime Analysis (Tableau Public)](https://public.tableau.com/views/ChicagoCrimeAnalysis_17439743970600/ChicagoCrimeAnalysis?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 ## Technologies Used
